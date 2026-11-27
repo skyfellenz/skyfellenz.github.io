@@ -61,6 +61,8 @@ header {
 
 /* --- HERO SECTION (MATCHING IMAGE) --- */
 .hero { 
+    background: linear-gradient(rgba(15, 23, 42, 0.24) 65%, var(--bg-navy)),
+        var(--bg-navy) url("images/engineering-hero.jpg") center / cover no-repeat;
     height: 100vh; 
     width: 100%;
     display: flex; 
