@@ -78,7 +78,7 @@ PAGES = {
         <h2 class="section-title">Resume</h2>
         <div class="file-card">
             <p>Download my current resume for full technical experience and skills.</p>
-            <a href="resume.pdf" class="btn-download" download>Download PDF</a>
+            <a href="resume.pdf" class="btn-download" download="Skyler_Fellenz_ Mechanical_Engineering_Intern_Resume.pdf">Download PDF</a>
         </div>
     </section>
 
